@@ -30,12 +30,17 @@ Record a short video of your project to display here on your README. You can do 
 - Upload the thumbnail image to your repo.
 - Use the following markdown code:
 
-[![Thumbnail for my projet](nameOfThumbnail.png)](youtube-URL-here)
+[![Thumbnail for my projet](Thumbnal.png)](youtube-URL-here)
+[![Video](https://youtu.be/WbHlmR-00-A)]
 
 ## Project Description
 
-Write a description of the goal and/or problem that your application. Include descriptions of what text is being analyzed, either if its text files you are using to interpret text and how the user interacts with your project.
+The goal of this project is to analyze the password provided by the user and make an evaluation of the strength (either WEAK or STRONG). Many people often create passwords and don't realize how unsecure it is thus why this project aims to provide an answer for them checking the following:
+- Length of Password
+- Contains a special char (e.g., $, !, %, &)
+- Is Not a Common Password
+
 
 ## NLP Techniques
 
-Write a description of what natural language technique (NLP) you implemented in your project. State which methods in your project are associated with this, and a brief explanation of how those methods work and how they are necessary in the NLP technique.
+NLP techniques implemented includes the use of a scanner class to get the password inputs from the user as well as using string methods like .trim, .indexOf, and .length() to check to create an evaluation of the password. The code is supposed to respond to the inputs of the user.
